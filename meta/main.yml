@@ -1,0 +1,20 @@
+---
+galaxy_info:
+  author: lackerok
+  namespace: lackerok
+  role_name: lighthouse
+  description: Installation and configuration of LightHouse
+  license: All Rights Reserved
+  min_ansible_version: "2.21"
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - noble
+
+  galaxy_tags:
+    - lighthouse
+    - clickhouse
+    - monitoring
+
+dependencies: []
